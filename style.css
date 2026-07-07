@@ -1,0 +1,1058 @@
+/* ==========================================================================
+   GLOBAL SETTINGS & SPORTS TYPOGRAPHY RESET
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #0c0c0c;
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+}
+
+/* REUSABLE HIGH-PERFORMANCE CONTAINERS */
+.section-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 90px 40px;
+    text-align: center;
+}
+
+.section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 38px;
+    font-weight: 400;
+    letter-spacing: 6px;
+    margin-bottom: 10px;
+}
+
+/* Elegant line separator graphic */
+.divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+.divider .line { 
+    height: 1px; 
+    width: 30px; 
+    background-color: #333; 
+}
+.divider .diamond { 
+    width: 4px; 
+    height: 4px; 
+    background-color: #555; 
+    transform: rotate(45deg); 
+    margin: 0 10px; 
+}
+
+/* ==========================================================================
+   1. FIXED HEADER NAVIGATION
+   ========================================================================== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 60px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    background: transparent;
+    transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.logo { 
+    text-align: center; 
+}
+.logo h1 { 
+    font-size: 20px; 
+    font-weight: 700; /* Impactful bold athletic typography profile */
+    letter-spacing: 4px; 
+}
+.logo .subtitle { 
+    font-size: 10px; 
+    letter-spacing: 5px; 
+    color: #888; 
+    display: block; 
+    margin-top: 4px; 
+}
+
+.nav-links a { 
+    color: #888; 
+    text-decoration: none; 
+    font-size: 11px; 
+    letter-spacing: 2px; 
+    margin: 0 18px; 
+    transition: color 0.3s; 
+}
+.nav-links a:hover, .nav-links a.active { 
+    color: #ffffff; 
+}
+
+.social-icons a { 
+    color: #888; 
+    margin-left: 20px; 
+    font-size: 14px; 
+    transition: color 0.3s; 
+}
+.social-icons a:hover { 
+    color: #ffffff; 
+}
+
+/* ==========================================================================
+   2. IMMERSIVE HERO ACTION BACKGROUND
+   ========================================================================== */
+/* ==========================================================================
+   DYNAMIC HERO IMAGE SLIDER ENGINE
+   ========================================================================== */
+/* ==========================================================================
+   DYNAMIC HERO VIDEO BACKGROUND ENGINE
+   ========================================================================== */
+/* ==========================================================================
+   PIXEL-PERFECT HERO VIDEO ENGINE (ANTI-BLUR)
+   ========================================================================== */
+.hero {
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background-color: #0c0c0c;
+}
+
+.hero-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Perfectly scales without subpixel distortion */
+    z-index: 1;
+    pointer-events: none;
+    
+    /* Hardware acceleration to ensure sharp rendering edges */
+    will-change: transform;
+    transform: translateZ(0); 
+    -webkit-transform: translateZ(0);
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Reduced opacity slightly to let the crisp video details shine through */
+    background: linear-gradient(180deg, rgba(12,12,12,0.2) 0%, rgba(12,12,12,0.65) 100%);
+    z-index: 2; 
+}
+
+.cta-btn {
+    display: inline-block;
+    padding: 14px 36px;
+    border: 1px solid #ffffff;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    background: transparent;
+    cursor: pointer;
+    font-family: 'Montserrat', sans-serif;
+    transition: all 0.4s ease;
+}
+.cta-btn:hover {
+    background-color: #ffffff;
+    color: #0c0c0c;
+}
+
+/* ==========================================================================
+   3. ATHLETIC PORTFOLIO MIXED ASPECT RATIO GRID & HOVERS
+   ========================================================================== */
+.categories { 
+    margin-bottom: 40px; 
+}
+.cat-link { 
+    color: #666; 
+    text-decoration: none; 
+    font-size: 11px; 
+    letter-spacing: 2px; 
+    margin: 0 15px; 
+    padding-bottom: 6px; 
+    display: inline-block;
+    transition: color 0.3s; 
+}
+.cat-link:hover, .cat-link.active { 
+    color: #fff; 
+    border-bottom: 1px solid #c5a880; 
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    background-color: #161616;
+    transition: opacity 0.3s ease;
+}
+
+/* Curated sports layouts via varied row block dimensions */
+.gallery-grid .gallery-item:nth-child(1),
+.gallery-grid .gallery-item:nth-child(2),
+.gallery-grid .gallery-item:nth-child(6) {
+    aspect-ratio: 4 / 5; /* Dynamic Portrait Track framing */
+}
+.gallery-grid .gallery-item:nth-child(3),
+.gallery-grid .gallery-item:nth-child(4),
+.gallery-grid .gallery-item:nth-child(5) {
+    aspect-ratio: 3 / 2; /* Wide Environmental tracking */
+}
+
+.gallery-item img {
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; 
+    display: block;
+    transition: transform 0.6s ease; 
+    filter: brightness(0.85);
+}
+.item-hover {
+    position: absolute;
+    top: 0; 
+    left: 0; 
+    width: 100%; 
+    height: 100%;
+    background-color: rgba(12, 12, 12, 0.9);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    padding: 20px;
+}
+.item-hover h3 { 
+    font-family: 'Cormorant Garamond', serif; 
+    font-size: 24px; 
+    font-weight: 400; 
+    letter-spacing: 2px; 
+    margin-bottom: 8px;
+}
+.item-hover p { 
+    font-size: 10px; 
+    letter-spacing: 2px; 
+    color: #c5a880; 
+    text-transform: uppercase;
+}
+.gallery-item:hover img { 
+    transform: scale(1.04); 
+}
+.gallery-item:hover .item-hover { 
+    opacity: 1; 
+}
+
+/* ==========================================================================
+   4. COMMERCIAL MOTION THEATER DECK
+   ========================================================================== */
+/* ==========================================================================
+   4. COMMERCIAL MOTION THEATER DECK & PLAYLIST REELS
+   ========================================================================== */
+.video-container-layout {
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+    gap: 30px;
+    margin-top: 20px;
+    text-align: left;
+}
+
+/* Active Stage Panel Stylings */
+.video-theater-panel {
+    background-color: #0c0c0c;
+    border: 1px solid #161616;
+    padding: 15px;
+}
+
+.video-wrapper-frame {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background-color: #000;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.video-wrapper-frame video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.video-meta-details {
+    padding: 25px 5px 5px 5px;
+}
+
+.video-meta-details h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px;
+    letter-spacing: 1px;
+    font-weight: 400;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.video-meta-details p {
+    font-size: 14px;
+    color: #8c8c8c;
+    line-height: 1.7;
+    font-weight: 300;
+}
+
+/* Vertical Playlist Deck Scrollable Setup */
+.video-playlist-deck {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-height: 520px; /* Locks height to perfectly match the 16:9 video player height */
+    overflow-y: auto;  /* Creates the dynamic scrollbar when adding custom videos */
+    padding-right: 8px;
+}
+
+/* Custom Scrollbar for a premium dark interface look */
+.video-playlist-deck::-webkit-scrollbar {
+    width: 4px;
+}
+.video-playlist-deck::-webkit-scrollbar-track {
+    background: #090909;
+}
+.video-playlist-deck::-webkit-scrollbar-thumb {
+    background: #252525;
+    border-radius: 4px;
+}
+.video-playlist-deck::-webkit-scrollbar-thumb:hover {
+    background: #c5a880; /* Changes to match accent brand color on hover */
+}
+
+/* Individual Playlist Deck Item Cards */
+.playlist-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: #111111;
+    border: 1px solid #1a1a1a;
+    padding: 12px;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.playlist-thumb {
+    position: relative;
+    width: 110px;
+    aspect-ratio: 16 / 9;
+    background-color: #000;
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+.playlist-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.5; /* Muted when inactive */
+    transition: transform 0.4s ease, opacity 0.3s ease;
+}
+
+.play-icon-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-size: 12px;
+    opacity: 0.3;
+    transition: opacity 0.3s ease, color 0.3s ease;
+}
+
+.playlist-meta {
+    flex: 1;
+}
+
+.playlist-meta h4 {
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    margin-bottom: 5px;
+    color: #b3b3b3;
+    line-height: 1.4;
+    transition: color 0.3s ease;
+}
+
+.playlist-meta span {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #555555;
+    font-weight: 700;
+    display: block;
+}
+
+/* ==========================================================================
+   INTERACTIVE HOVER AND ACTIVE TRACKING STATES
+   ========================================================================== */
+.playlist-item:hover {
+    background-color: #151515;
+    border-color: #2a2a2a;
+}
+
+.playlist-item:hover .playlist-thumb img {
+    opacity: 0.8;
+    transform: scale(1.05);
+}
+
+.playlist-item:hover .play-icon-overlay {
+    opacity: 0.8;
+    color: #c5a880;
+}
+
+.playlist-item:hover .playlist-meta h4 {
+    color: #ffffff;
+}
+
+/* Active Category Selection State via JS styling toggle hook */
+.playlist-item.active {
+    background-color: #161616;
+    border-color: #333333;
+    border-left: 3px solid #c5a880; /* Dynamic gold visual focus strip */
+}
+
+.playlist-item.active .playlist-thumb img {
+    opacity: 1;
+}
+
+.playlist-item.active .play-icon-overlay {
+    opacity: 1;
+    color: #c5a880;
+}
+
+.playlist-item.active .playlist-meta h4 {
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.playlist-item.active .playlist-meta span {
+    color: #c5a880; /* Highlights category tag color when live */
+}
+
+/* ==========================================================================
+   5. FEATURED PRESS ESSAY BLOCK
+   ========================================================================== */
+.featured-project {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    background-color: #111111;
+    align-items: center;
+    width: 100%;
+}
+.project-img-wrapper { 
+    width: 100%; 
+    height: 600px; 
+    background-color: #1d1d1d;
+}
+.project-img-wrapper img { 
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; 
+    filter: brightness(0.9);
+}
+.project-info { 
+    padding: 80px; 
+}
+.project-info .tag { 
+    font-size: 10px; 
+    letter-spacing: 3px; 
+    color: #c5a880; 
+    display: block; 
+    margin-bottom: 15px;
+}
+.project-info h3 { 
+    font-family: 'Cormorant Garamond', serif; 
+    font-size: 36px; 
+    font-weight: 400; 
+    letter-spacing: 3px; 
+    margin-bottom: 20px;
+}
+.project-info p { 
+    font-size: 14px; 
+    line-height: 1.8; 
+    color: #aaa; 
+    margin-bottom: 30px; 
+    font-weight: 300;
+}
+.text-link { 
+    color: #ffffff; 
+    text-decoration: none; 
+    font-size: 12px; 
+    letter-spacing: 2px; 
+    text-transform: uppercase; 
+    border-bottom: 1px solid #444; 
+    padding-bottom: 4px; 
+    transition: border-color 0.3s;
+}
+.text-link:hover { 
+    border-color: #c5a880; 
+}
+
+/* ==========================================================================
+   6. TECHNICAL SERVICES, TEAMS & PRICING GRID SYSTEM
+   ========================================================================== */
+.services-grid { 
+    display: grid; 
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 30px; 
+    margin-top: 20px;
+}
+.service-card { 
+    padding: 40px 20px; 
+    border: 1px solid #1c1c1c; 
+    background-color: #0f0f0f; 
+    transition: transform 0.3s, border-color 0.3s; 
+}
+.service-card i { 
+    font-size: 24px; 
+    color: #c5a880; 
+    margin-bottom: 20px; 
+}
+.service-card h3 { 
+    font-family: 'Cormorant Garamond', serif; 
+    font-size: 22px; 
+    font-weight: 400; 
+    margin-bottom: 12px; 
+    letter-spacing: 1px;
+}
+.service-card p { 
+    font-size: 12px; 
+    color: #888; 
+    line-height: 1.6; 
+    font-weight: 300;
+}
+.service-card:hover { 
+    transform: translateY(-4px); 
+    border-color: #333;
+}
+
+/* Custom list layout rules inside specific pricing blocks */
+.service-card div p {
+    font-size: 13px !important;
+    color: #999 !important;
+    margin-bottom: 12px;
+}
+.service-card div p i {
+    font-size: 11px !important;
+    margin-bottom: 0 !important;
+}
+
+/* ==========================================================================
+   7. RUNNING SLIDER TESTIMONIAL BANNER
+   ========================================================================== */
+.testimonials { 
+    background-color: #111; 
+    padding: 100px 40px; 
+    text-align: center;
+}
+.testimonial-slider .stars { 
+    color: #c5a880; 
+    font-size: 12px; 
+    margin-bottom: 25px;
+}
+.testimonial-slider .review { 
+    font-family: 'Cormorant Garamond', serif; 
+    font-size: 26px; 
+    font-style: italic; 
+    max-width: 800px; 
+    margin: 0 auto 30px auto; 
+    line-height: 1.6; 
+    color: #ddd;
+}
+.client-info { 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    gap: 15px;
+}
+.client-avatar { 
+    width: 50px; 
+    height: 50px; 
+    border-radius: 50%; 
+    object-fit: cover; 
+    background-color: #333;
+}
+.client-info h4 { 
+    font-size: 11px; 
+    letter-spacing: 2px; 
+    text-transform: uppercase; 
+    color: #888;
+}
+
+/* ==========================================================================
+   8. STRATEGIST BIOGRAPHY PREVIEW
+   ========================================================================== */
+.about-grid { 
+    display: grid; 
+    grid-template-columns: 1fr 1fr; 
+    gap: 80px; 
+    align-items: center; 
+    text-align: left;
+}
+.about-text p { 
+    font-size: 14px; 
+    color: #aaa; 
+    line-height: 1.8; 
+    margin-bottom: 20px; 
+    font-weight: 300;
+}
+.about-image { 
+    height: 500px; 
+    background-color: #1a1a1a;
+}
+.about-image img { 
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover;
+}
+
+/* ==========================================================================
+   9. CONTINUOUS INSTAGRAM MEDIA FEED
+   ========================================================================== */
+.instagram-feed { 
+    background-color: #090909; 
+    padding: 40px 0 0 0; 
+    text-align: center;
+}
+.insta-header { 
+    margin-bottom: 25px; 
+    color: #888; 
+    font-size: 11px; 
+    letter-spacing: 2px; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    gap: 8px;
+}
+.insta-grid { 
+    display: grid; 
+    grid-template-columns: repeat(5, 1fr); 
+}
+.insta-item { 
+    aspect-ratio: 1 / 1; 
+    overflow: hidden; 
+    background-color: #161616;
+}
+.insta-item img { 
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; 
+    filter: grayscale(0.3) brightness(0.8); 
+    transition: all 0.4s;
+}
+.insta-item:hover img { 
+    filter: grayscale(0) brightness(1); 
+}
+
+/* ==========================================================================
+   10. MEDIA DISPATCH ASSIGNMENT FORM CORES
+   ========================================================================== */
+/* ==========================================================================
+   9. CONTACT & BOOKING SECTION (FORMSPREE OPTIMIZED)
+   ========================================================================== */
+.contact-section {
+    padding: 100px 0;
+    background-color: #080808;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 50px;
+    margin-top: 40px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form input[type="date"],
+.contact-form select,
+.contact-form textarea {
+    background: #111111;
+    border: 1px solid #1c1c1c;
+    padding: 16px;
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    outline: none;
+    transition: all 0.3s ease;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Force dark theme icons for modern browsers' native datepicker UI */
+.contact-form input[type="date"] {
+    color-scheme: dark;
+}
+
+/* Form element focus animations */
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    border-color: #c5a880;
+    background: #141414;
+    box-shadow: 0 0 10px rgba(197, 168, 128, 0.1);
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 140px;
+}
+
+/* Layout for static informational grid panel */
+.contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: left;
+    padding-left: 20px;
+    border-left: 1px solid #161616;
+}
+
+.contact-details h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.contact-details p {
+    font-size: 14px;
+    color: #8c8c8c;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-weight: 300;
+}
+
+.contact-details p i {
+    color: #c5a880;
+    font-size: 16px;
+    width: 20px;
+    text-align: center;
+}
+
+.map-placeholder {
+    margin-top: auto;
+    background-color: #0c0c0c;
+    border: 1px solid #161616;
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Dynamic Live Status Notifications Container */
+#bookingStatus {
+    margin-top: 15px;
+    font-size: 13px;
+    text-align: left;
+    padding: 15px;
+    letter-spacing: 0.5px;
+    font-weight: 400;
+    line-height: 1.5;
+    border-radius: 2px;
+    animation: fadeInStatus 0.4s ease forwards;
+}
+
+@keyframes fadeInStatus {
+    from { opacity: 0; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ==========================================================================
+   RESPONSIVE LAYOUT BREAKPOINTS
+   ========================================================================== */
+@media (max-width: 968px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .contact-details {
+        padding-left: 0;
+        border-left: none;
+        border-top: 1px solid #161616;
+        padding-top: 40px;
+    }
+    
+    .map-placeholder {
+        height: 150px;
+        margin-top: 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .form-row {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+
+/* ==========================================================================
+   11. BRANDED MATRIX SITE FOOTER
+   ========================================================================== */
+.site-footer { 
+    border-top: 1px solid #161616; 
+    padding: 50px 60px; 
+    background-color: #090909; 
+}
+.footer-content { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    max-width: 1400px; 
+    margin: 0 auto;
+}
+.footer-brand h3 { 
+    font-size: 14px; 
+    letter-spacing: 3px; 
+    font-weight: 400; 
+    margin-bottom: 6px;
+}
+.footer-brand p { 
+    font-size: 10px; 
+    color: #555; 
+    letter-spacing: 1px;
+}
+.footer-links a { 
+    color: #555; 
+    text-decoration: none; 
+    font-size: 11px; 
+    margin-left: 25px; 
+    letter-spacing: 1px; 
+    transition: color 0.3s;
+}
+.footer-links a:hover { 
+    color: #fff; 
+}
+
+/* ==========================================================================
+   12. PREMIUM GLASSMORPHISM HOTLINE BUTTON
+   ========================================================================== */
+.whatsapp-float {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 999;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 20px;
+    background-color: rgba(37, 211, 102, 0.12); 
+    border: 1px solid #25D366;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-radius: 50px;
+    color: #ffffff;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: 500;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+}
+.whatsapp-float i {
+    font-size: 16px;
+    color: #25D366;
+    transition: transform 0.4s ease;
+}
+.whatsapp-float:hover {
+    background-color: #25D366;
+    color: #0c0c0c;
+    box-shadow: 0 6px 25px rgba(37, 211, 102, 0.4);
+    transform: translateY(-3px);
+}
+.whatsapp-float:hover i {
+    color: #0c0c0c;
+    transform: rotate(15deg) scale(1.1);
+}
+
+/* ==========================================================================
+   13. COMPREHENSIVE RESPONSIVE DESIGN INTERCEPTS
+   ========================================================================== */
+@media (max-width: 1024px) {
+    .services-grid { 
+        grid-template-columns: repeat(2, 1fr) !important; 
+    }
+    .video-container-layout,
+    .featured-project, 
+    .about-grid, 
+    .contact-grid { 
+        grid-template-columns: 1fr; 
+        gap: 40px; 
+    }
+    .video-playlist-deck {
+        max-height: none;
+    }
+    .project-info { 
+        padding: 40px 0; 
+    }
+    .project-img-wrapper { 
+        height: 400px; 
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar { 
+        flex-direction: column; 
+        gap: 25px; 
+        padding: 30px 20px; 
+        position: absolute; 
+        background: #0c0c0c !important;
+    }
+    .nav-links { 
+        display: flex; 
+        flex-wrap: wrap; 
+        justify-content: center; 
+        gap: 12px; 
+    }
+    .nav-links a {
+        margin: 0 10px;
+    }
+    .hero {
+        height: 70vh;
+    }
+    .hero-content h2 { 
+        font-size: 36px; 
+    }
+    .gallery-grid { 
+        grid-template-columns: repeat(2, 1fr); 
+    }
+    .insta-grid { 
+        grid-template-columns: repeat(3, 1fr); 
+    }
+    .form-row { 
+        flex-direction: column; 
+        gap: 20px; 
+    }
+    .footer-content { 
+        flex-direction: column; 
+        gap: 20px; 
+        text-align: center; 
+    }
+    .footer-links a { 
+        margin: 0 10px; 
+    }
+    .whatsapp-text {
+        display: none; 
+    }
+    .whatsapp-float {
+        bottom: 20px;
+        right: 20px;
+        padding: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .services-grid {
+        grid-template-columns: 1fr !important;
+    }
+    .gallery-grid { 
+        grid-template-columns: 1fr; 
+    }
+    .insta-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .playlist-item { 
+        flex-direction: column; 
+    }
+    .playlist-thumb { 
+        width: 100%; 
+    }
+}
+/* ==========================================
+   FORMSPREE STATUS MESSAGE
+========================================== */
+
+#bookingStatus {
+    display: none;
+    margin-top: 20px;
+    padding: 15px 18px;
+    border-radius: 8px;
+    border: 1px solid transparent;
+    background: rgba(255,255,255,0.05);
+    color: #ffffff;
+    font-size: 14px;
+    line-height: 1.6;
+    letter-spacing: 0.5px;
+    transition: all 0.35s ease;
+    opacity: 0;
+    transform: translateY(10px);
+}
+
+#bookingStatus.show {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Loading */
+#bookingStatus.loading {
+    background: rgba(197,168,128,0.10);
+    border-color: #c5a880;
+    color: #c5a880;
+}
+
+/* Success */
+#bookingStatus.success {
+    background: rgba(46,204,113,0.12);
+    border-color: #2ecc71;
+    color: #2ecc71;
+}
+
+/* Error */
+#bookingStatus.error {
+    background: rgba(231,76,60,0.12);
+    border-color: #e74c3c;
+    color: #e74c3c;
+}
