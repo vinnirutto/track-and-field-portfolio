@@ -1,3 +1,25 @@
+//Hamburger icon functionality
+document.addEventListener('DOMContentLoaded', () => {
+    const navToggle = document.querySelector('.nav-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    const navAnchors = document.querySelectorAll('.nav-links a');
+
+    // Toggle menu dropdown display state on menu button click
+    navToggle.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+        navToggle.classList.toggle('open');
+    });
+
+    // Close the dropdown layout automatically when clicking any section anchor links
+    navAnchors.forEach(link => {
+        link.addEventListener('click', () => {
+            navLinks.classList.remove('active');
+            navToggle.classList.remove('open');
+        });
+    });
+});
+
+
 document.addEventListener('DOMContentLoaded', () => {
     
     // ==========================================================================
