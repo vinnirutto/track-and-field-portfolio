@@ -8,6 +8,10 @@
     scroll-behavior: smooth;
 }
 
+body, html{
+    overflow-x: hidden;
+}
+
 body {
     background-color: #0c0c0c;
     color: #ffffff;
@@ -19,6 +23,7 @@ body {
 
 /* --- RESPONSIVE NAVIGATION STYLES --- */
 
+/* Default button setup (hidden on desktops) */
 .nav-toggle {
     display: none;
     background: none;
@@ -47,7 +52,7 @@ body {
 
     /* Transform the navbar link tray into a mobile overlay drawer */
     .nav-links {
-        display: none !important;
+        display: none !important; /* Hidden by default */
         flex-direction: column;
         position: absolute;
         top: 100%;
@@ -61,7 +66,7 @@ body {
     }
 
     .nav-links.active {
-        display: flex !important; 
+        display: flex !important; /* Displayed when toggled via JS */
     }
 
     .nav-links a {
@@ -90,14 +95,13 @@ body {
     .about-grid, 
     .contact-grid, 
     .video-container-layout {
-        grid-template-columns: 1fr !important;
+        grid-template-columns: 1fr !important; /* Stack layouts into single column on mobile */
     }
     
     .featured-project {
         flex-direction: column;
     }
 }
-
 
 /* REUSABLE HIGH-PERFORMANCE CONTAINERS */
 .section-container {
