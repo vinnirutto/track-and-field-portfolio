@@ -16,6 +16,89 @@ body {
     overflow-x: hidden;
 }
 
+
+/* --- RESPONSIVE NAVIGATION STYLES --- */
+
+.nav-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 1001;
+}
+
+.nav-toggle .close-icon {
+    display: none;
+}
+
+/* Mobile Responsiveness Rules (Screens under 768px) */
+@media (max-width: 768px) {
+    .navbar {
+        position: relative;
+        justify-content: space-between;
+        padding: 15px 20px;
+    }
+
+    .nav-toggle {
+        display: block; /* Show hamburger button */
+    }
+
+    /* Transform the navbar link tray into a mobile overlay drawer */
+    .nav-links {
+        display: none !important;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #000;
+        padding: 20px 0;
+        text-align: center;
+        border-bottom: 1px solid #161616;
+        z-index: 1000;
+    }
+
+    .nav-links.active {
+        display: flex !important; 
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 15px 0;
+        width: 100%;
+    }
+
+    /* Hide standard social links icon tray on mobile if it clutters the bar */
+    .navbar .social-icons {
+        display: none; 
+    }
+
+    /* Switch when toggle is open */
+    .nav-toggle.open .menu-icon {
+        display: none;
+    }
+    
+    .nav-toggle.open .close-icon {
+        display: block;
+    }
+
+    /* --- PAGE GRID RESPONSIVENESS PATCHES --- */
+    .gallery-grid, 
+    .services-grid, 
+    .about-grid, 
+    .contact-grid, 
+    .video-container-layout {
+        grid-template-columns: 1fr !important;
+    }
+    
+    .featured-project {
+        flex-direction: column;
+    }
+}
+
+
 /* REUSABLE HIGH-PERFORMANCE CONTAINERS */
 .section-container {
     max-width: 1400px;
